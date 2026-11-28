@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://rithwanul.github.io/sitemap.xml
